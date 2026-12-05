@@ -1,51 +1,48 @@
 
-# ¡Hola! Soy Johann Tapia 👋
+# Johann Tapia León
 
-### 💻 Informática | Desarrollo de Software | Chile 🇨🇱
+Egresado de Técnico en Informática | Desarrollo de Software
 
-## 👨‍💻 Sobre mí
+## Sobre mí
 
-- 🎓 Egresado de Técnico en Informática de IPLACEX.
-- 🐍 Actualmente perfeccionando mis conocimientos en Python.
-- 💻 Interesado en desarrollo backend y bases de datos.
-- 📚 Comprometido con el aprendizaje continuo.
-- 🌎 Buscando mi primera oportunidad laboral en TI.
+Egresado de Técnico en Informática del Instituto Profesional IPLACEX, con interés en el desarrollo backend y las bases de datos.
 
-## 🛠️ Tecnologías y herramientas
+Actualmente estoy fortaleciendo mis conocimientos en Python mediante ejercicios prácticos y proyectos personales.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+Busco mi primera oportunidad laboral en el área informática, con disponibilidad para trabajar de forma remota desde Chile.
 
-## 📂 Proyectos
+## Tecnologías y herramientas
+
+- Lenguajes: Python, SQL, HTML y CSS.
+- Frameworks: Flask.
+- Bases de datos: SQLite, SQL Server.
+- Herramientas: Git, GitHub y Visual Studio Code.
+
+## Proyectos
 
 ### Sistema de Asistencia Escolar
 
-Proyecto de título orientado a la gestión de asistencia escolar, alumnos, profesores y cursos.
+Aplicación web desarrollada como proyecto de título para la gestión de alumnos, profesores, cursos y asistencia escolar.
 
-**Tecnologías:** Python, Flask, SQLite, SQLAlchemy, HTML y CSS.
+- Autenticación de usuarios.
+- Control de acceso mediante roles.
+- Operaciones CRUD.
+- Base de datos relacional.
+- Arquitectura multicapa.
+- Despliegue en PythonAnywhere.
 
-🔗 [Ver aplicación web](https://johanntapia1.pythonanywhere.com)
+Tecnologías: Python, Flask, SQLite, SQLAlchemy, HTML y CSS.
 
-## 🎯 Objetivos actuales
+[Ver aplicación web](https://johanntapia1.pythonanywhere.com)
 
-- Fortalecer mis habilidades de programación.
-- Especializarme en desarrollo backend.
-- Construir mi portafolio profesional.
-- Aprender nuevas tecnologías.
-- Conseguir mi primera oportunidad como desarrollador junior.
+## Actualmente aprendiendo
 
-## 🤝 Contacto
+- Fundamentos de programación con Python.
+- Programación orientada a objetos.
+- Desarrollo backend.
+- Control de versiones con Git.
 
-![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
+## Contacto
 
-📍 Talca, Chile.
-
----
-
-⭐ Aprendiendo, programando y mejorando cada día.
+- [LinkedIn](https://www.linkedin.com/in/johann-tapia-león-b916a8423/)
+- Talca, Región del Maule, Chile.
